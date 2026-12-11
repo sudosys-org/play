@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-gwHBExah.js","./index-Dlbgm4qF.js","./index-5FxfobfI.css"])))=>i.map(i=>d[i]);
+import{i as e,t}from"./index-Dlbgm4qF.js";var n;(function(e){e[e.Flush=0]=`Flush`,e[e.Add=1]=`Add`})(n||(n={}));var r=e(`TextToSpeech`,{web:()=>t(()=>import(`./web-gwHBExah.js`).then(e=>new e.TextToSpeechWeb),__vite__mapDeps([0,1,2]),import.meta.url)});`speechSynthesis`in window&&window.speechSynthesis;export{r as TextToSpeech};
