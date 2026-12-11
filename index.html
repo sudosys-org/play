@@ -3,12 +3,150 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>SudoSys games</title>
-    <meta http-equiv="refresh" content="0; url=/akshar/" />
-    <link rel="canonical" href="/akshar/" />
+    <title>SudoGames · खेल</title>
+    <meta name="description" content="Free games from SudoSys that teach while you play, in Hindi, English and more Indian languages. Akshar, a daily word puzzle. Brahmand, learn the universe by playing with it." />
+    <meta name="theme-color" content="#120d33" />
     <meta name="google-adsense-account" content="ca-pub-2460778350172206" />
+    <link rel="canonical" href="https://play.sudosys.org/" />
+    <link rel="icon" type="image/svg+xml" href="/brahmand/icon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://play.sudosys.org/" />
+    <meta property="og:title" content="SudoGames" />
+    <meta property="og:description" content="Free games that teach while you play, in Hindi, English and more Indian languages." />
+    <meta property="og:image" content="https://play.sudosys.org/brahmand/icon-512.png" />
+    <style>
+      :root {
+        --bg1: #0b0a24;
+        --bg2: #24104a;
+        --card: rgba(255, 255, 255, 0.07);
+        --line: rgba(255, 255, 255, 0.14);
+        --text: #f4f1ff;
+        --muted: #b9b2d9;
+        --accent: #ffcf5a;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; }
+      body {
+        min-height: 100vh;
+        color: var(--text);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", sans-serif;
+        line-height: 1.55;
+        background:
+          radial-gradient(1200px 600px at 80% -10%, rgba(140, 90, 255, 0.35), transparent 60%),
+          radial-gradient(900px 500px at -10% 110%, rgba(255, 140, 60, 0.18), transparent 60%),
+          linear-gradient(160deg, var(--bg1), var(--bg2));
+        background-attachment: fixed;
+      }
+      body::before {
+        /* faint stars */
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background-image:
+          radial-gradient(1px 1px at 12% 18%, #fff8, transparent),
+          radial-gradient(1px 1px at 68% 12%, #fff6, transparent),
+          radial-gradient(1.5px 1.5px at 84% 40%, #fff9, transparent),
+          radial-gradient(1px 1px at 30% 62%, #fff5, transparent),
+          radial-gradient(1px 1px at 52% 86%, #fff6, transparent),
+          radial-gradient(1.5px 1.5px at 8% 78%, #fff7, transparent),
+          radial-gradient(1px 1px at 92% 82%, #fff5, transparent);
+      }
+      main { position: relative; max-width: 960px; margin: 0 auto; padding: 56px 20px 40px; }
+      header { text-align: center; margin-bottom: 40px; }
+      .brand { letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.8rem; color: var(--accent); font-weight: 700; }
+      h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 10px 0 12px; }
+      .lead { color: var(--muted); font-size: 1.1rem; max-width: 640px; margin: 0 auto; }
+      .lead span { display: block; }
+      .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+      .game {
+        display: flex;
+        flex-direction: column;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        padding: 24px;
+        backdrop-filter: blur(6px);
+      }
+      .top { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+      .top img { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35); }
+      h2 { margin: 0; font-size: 1.45rem; line-height: 1.2; }
+      h2 small { display: block; font-size: 0.9rem; font-weight: 500; color: var(--muted); }
+      .game p { margin: 0 0 10px; }
+      .game .hi { color: var(--muted); }
+      .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 18px; padding: 0; list-style: none; }
+      .tags li { font-size: 0.8rem; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+      .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+      .btn {
+        display: inline-block;
+        padding: 11px 18px;
+        border-radius: 999px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1px solid var(--line);
+        color: var(--text);
+        background: rgba(255, 255, 255, 0.06);
+      }
+      .btn.primary { background: var(--accent); color: #23153f; border-color: transparent; }
+      .btn:hover, .btn:focus-visible { filter: brightness(1.1); outline: 2px solid var(--accent); outline-offset: 2px; }
+      .soon { font-size: 0.85rem; color: var(--muted); align-self: center; }
+      .about { margin: 48px auto 0; max-width: 680px; text-align: center; color: var(--muted); }
+      .about h3 { color: var(--text); margin-bottom: 6px; }
+      footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); text-align: center; font-size: 0.88rem; color: var(--muted); }
+      footer a { color: var(--muted); }
+    </style>
   </head>
   <body>
-    <p><a href="/akshar/">Akshar · अक्षर: a daily word puzzle</a></p>
+    <main>
+      <header>
+        <div class="brand">SudoGames</div>
+        <h1>Play. Learn. Every day.<br />खेलिए, सीखिए, रोज़।</h1>
+        <p class="lead">
+          <span>Free games that teach while you play, in Hindi, English and more Indian languages.</span>
+          <span lang="hi">मुफ़्त खेल जो खेलते-खेलते सिखाते हैं, हिंदी, अंग्रेज़ी और दूसरी भारतीय भाषाओं में।</span>
+        </p>
+      </header>
+
+      <section class="games" aria-label="SudoGames games">
+        <article class="game">
+          <div class="top">
+            <img src="/akshar/icon-192.png" alt="" width="72" height="72" />
+            <h2>Akshar <small lang="hi">अक्षर</small></h2>
+          </div>
+          <p>Five new words to unscramble every day, each with a clue. Keep your streak going and share your result on WhatsApp without giving away the answers.</p>
+          <p class="hi" lang="hi">हर दिन सुलझाने के लिए पाँच नए शब्द, हर एक के साथ एक संकेत। सिलसिला बनाए रखिए और जवाब बताए बिना अपना नतीजा WhatsApp पर साझा कीजिए।</p>
+          <ul class="tags"><li>Word puzzle</li><li>Daily</li><li>10 Indian languages</li></ul>
+          <div class="actions">
+            <a class="btn primary" href="https://play.google.com/store/apps/details?id=org.sudosys.akshar">Get it on Google Play</a>
+            <a class="btn" href="/akshar/">Play in browser</a>
+          </div>
+        </article>
+
+        <article class="game">
+          <div class="top">
+            <img src="/brahmand/icon-192.png" alt="" width="72" height="72" />
+            <h2>Brahmand <small lang="hi">ब्रह्मांड</small></h2>
+          </div>
+          <p>Learn the universe by playing with it. 36 hands-on topics, from the Moon's phases to black holes, with every fact linked to its source.</p>
+          <p class="hi" lang="hi">खेल-खेल में ब्रह्मांड को समझिए। चंद्रमा की कलाओं से ब्लैक होल तक 36 विषय, और हर तथ्य के साथ उसका स्रोत।</p>
+          <ul class="tags"><li>Science</li><li>Space</li><li>Hindi · English · Marathi · Bengali</li></ul>
+          <div class="actions">
+            <a class="btn primary" href="/brahmand/">Play in browser</a>
+            <span class="soon">Coming soon on Google Play</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="about">
+        <h3>About us</h3>
+        <p>SudoSys builds simple, honest games for learners in India: no sign-up, nothing to buy, and content in your own language.</p>
+        <p lang="hi">SudoSys भारत के सीखने वालों के लिए सरल खेल बनाता है: न साइन-अप, न खरीदारी, और आपकी अपनी भाषा में।</p>
+      </section>
+
+      <footer>
+        Made in India by <a href="https://sudosys.org/">SudoSys</a> ·
+        Privacy: <a href="/akshar/privacy.html">Akshar</a>, <a href="/brahmand/privacy.html">Brahmand</a>
+      </footer>
+    </main>
   </body>
 </html>
